@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.3
+UI now uses the display name for shotgun entity types rather than the system name.
+
+*Details:*
+This is relevant if you are using custom entities and want to load them into your scene using the loader. previously, these would show up with their API names in the UI, e.g. CustomEntity08. Now they show up using their display name, e.g. whatever has been defined in the shotgun site preferences.
+
 # v0.2.2
 Updated manifest to use v0.1.4 of the widget framework.
 
@@ -17,6 +23,8 @@ Support for user sandboxes, workspaces and reload
 
 # v0.1.0
 Initial release
+
+
 
 
 
