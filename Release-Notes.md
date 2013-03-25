@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.4
+Better handling of the displaying of custom entities
+
+*Details:*
+* Updated to v0.1.5 of the widget framework
+* The display name is now used for entity types when they are listed
+
 # v0.2.3
 UI now uses the display name for shotgun entity types rather than the system name.
 
@@ -23,6 +30,8 @@ Support for user sandboxes, workspaces and reload
 
 # v0.1.0
 Initial release
+
+
 
 
 
