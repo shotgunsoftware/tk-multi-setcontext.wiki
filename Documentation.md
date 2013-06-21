@@ -14,7 +14,7 @@ hand side:
 </center>
 
 You can then browse to the appropriate task and double click on the task in order to switch 
-tank's work area to point at that task instead. When switching, Tank will restart its engine and
+Sgtk's work area to point at that task instead. When switching, Sgtk will restart its engine and
 reload all environments, so the menu may change as part of the switch - if you are switching from
 a shot to an asset, very different tools may be used in the workflow, so completely different 
 apps may be loaded in the two environments.
