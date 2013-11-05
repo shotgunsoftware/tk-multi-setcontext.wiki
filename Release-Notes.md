@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.8
+UI Tweaks to address performance when lots of records are displayed.
+
+*Details:*
+Instead of displaying all records that are matching a search query, the UI now caps the number of records that are displayed.
+When this happens, a button appears which lets you load the entire dataset if desirable. This speeds up loading and searching.
+
 # v0.2.7
 Updated to use latest version of the widget framework
 
@@ -39,6 +46,8 @@ Support for user sandboxes, workspaces and reload
 
 # v0.1.0
 Initial release
+
+
 
 
 
